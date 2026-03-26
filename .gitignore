@@ -1,0 +1,29 @@
+# Flutter/Dart
+**/build/
+**/.dart_tool/
+**/.packages
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle
+**/.gradle/
+**/local.properties
+**/*.jks
+**/*.keystore
+
+# Build scripts
+build_all.sh
+gradle_fix.sh
+apks/
